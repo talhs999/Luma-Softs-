@@ -1,6 +1,6 @@
 // Centralized portfolio data — will be fetched from Supabase later
 import React from "react";
-import { Monitor, ShoppingCart, Bot, Smartphone, Palette, BarChart, Utensils } from "lucide-react";
+import { Monitor, ShoppingCart, Bot, Smartphone, Palette, BarChart, Utensils, TrendingUp } from "lucide-react";
 
 export const PORTFOLIO_CATEGORIES = [
   "All",
@@ -15,6 +15,35 @@ export const PORTFOLIO_CATEGORIES = [
 ];
 
 export const ALL_PORTFOLIO = [
+  {
+    slug: "papa-bistro-social-media-management",
+    title: "Papa Bistro Salzburg — Full 1-Month Social Media & Reels Growth (20K+ Views)",
+    category: "Digital Marketing",
+    featuredImage: "/papa-bistro-smm-showcase.png",
+    images: [
+      "/papa-bistro-smm-showcase.png",
+      "/papa-bistro-smm-insights.png",
+      "/papa-bistro-smm-grid.png"
+    ],
+    client: "Papa Bistro (@papa_bistro_at • Salzburg, Austria)",
+    duration: "1 Month (30 Days)",
+    technologies: [
+      "Instagram Reels",
+      "Social Media Management",
+      "Content Production",
+      "Meta Business Suite",
+      "Menu Poster Design",
+      "Local Austrian SEO"
+    ],
+    description: "Complete 1-month Instagram & Social Media Management campaign for Papa Bistro (@papa_bistro_at) in Salzburg, Austria. Delivered 48 high-impact posts, food Reels, Tages-Menü (€5,99) posters, and profile branding—generating 24,850+ monthly views (20K+ views) with 86.3% non-follower local discovery across Salzburg.",
+    challenge: "Papa Bistro had an unoptimized Instagram presence with inconsistent posts and low local discovery in Salzburg. They needed daily multilingual (German & English) content, engaging short-form Reels, and promotional Tages-Menü posters capable of driving foot traffic and website orders.",
+    solution: "Luma Softs took over complete 30-day social media management: redesigned their Instagram bio, highlights (Speisekarte & Halal), produced 48 custom posts & cinematic food Reels (highlighting signature dishes like Sabzi Gosht & Basmati Biryani), and engineered Reels-first discovery hooks yielding 82.7% Reels reach share.",
+    results: "Surpassed 24,850+ monthly views (20K+ views) and 18,420+ unique viewers within 30 days. Achieved 86.3% non-follower organic discovery across Salzburg, Austria and converted profile traffic directly to papabistro.com.",
+    testimonial: "Luma Softs handled our entire Instagram for a full month—48 posts, Reels, and daily menu creatives. Reaching 20K+ views in Salzburg brought fresh diners into the restaurant every single week!",
+    liveUrl: "https://www.instagram.com/papa_bistro_at/",
+    icon: <TrendingUp />,
+    show_on_home: true,
+  },
   {
     slug: "papa-bistro-salzburg",
     title: "Papa Bistro Salzburg — Rapid E-Commerce in 4 Days",

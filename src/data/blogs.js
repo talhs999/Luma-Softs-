@@ -1,6 +1,64 @@
 // Centralized static blog data for Luma Softs
 export const STATIC_BLOGS = [
   {
+    slug: "social-media-management-instagram-reels-growth-20k-views-case-study",
+    title: "How We Generated 20K+ Monthly Instagram Views in 30 Days for a Restaurant Brand (Papa Bistro Case Study)",
+    category: "Digital Marketing",
+    date: "December 2, 2026",
+    description: "Full 1-month Instagram & Social Media Management breakdown for @papa_bistro_at in Salzburg, Austria—48 posts & Reels delivered, 24,850+ monthly views (20K+), and 86.3% non-follower reach.",
+    desc: "Full 1-month Instagram & Social Media Management breakdown for @papa_bistro_at in Salzburg, Austria—48 posts & Reels delivered, 24,850+ monthly views (20K+), and 86.3% non-follower reach.",
+    content: `
+> **TL;DR:** In just **30 days** of end-to-end Social Media Management, **[Luma Softs](/)** took **Papa Bistro (@papa_bistro_at)** in Salzburg, Austria to **24,850+ Monthly Views (20K+)**, **18,420 unique viewers**, and **86.3% non-follower organic discovery** by producing **48 custom posts, Tages-Menü posters, and short-form Reels**.
+
+![Papa Bistro 20K+ Monthly Views Social Media Case Study](/papa-bistro-smm-showcase.png)
+
+Most local businesses and restaurants post random photos once a week and wonder why nobody discovers them. 
+
+When **Papa Bistro Salzburg** partnered with **[Luma Softs](/)** for complete **1-Month Social Media Management**, our objective was clear: turn \`@papa_bistro_at\` into a high-discovery local magnet for Halal and Desi cuisine across Salzburg—while funneling viewers directly to their [custom 4-day ordering website](/portfolio/papa-bistro-salzburg).
+
+---
+
+## 30-Day Campaign Performance Breakdown
+
+| Metric | 1-Month Result | Impact |
+| :--- | :--- | :--- |
+| **Total Monthly Views** | **24,850+ (20K+)** | Consistent local reach across Salzburg |
+| **Non-Followers Reach** | **86.3%** | Massive fresh customer discovery |
+| **Reels Share of Views** | **82.7%** | Short-form video drove primary growth |
+| **Total Deliverables** | **48 Posts & Reels** | Daily menu offers, dishes & brand stories |
+| **Unique Viewers Reached** | **18,420+** | High-intent local diners & tourists |
+
+![Papa Bistro Account Insights 20K+ Views](/papa-bistro-smm-insights.png)
+
+---
+
+## What Luma Softs Executed in 30 Days
+
+### 1. Profile, Bio & Story Highlights Conversion Funnel
+Before publishing a single campaign post, we restructured \`@papa_bistro_at\` for instant trust:
+- Clear **100% Halal & Desi Food Restaurant** positioning in German & English.
+- Exact **Salzburg address** (\`Ignaz-Harrer-Strasse 48, 5020 Salzburg\`), clickable phone line, and direct link to \`papabistro.com\`.
+- Custom dark-gold branded **Story Highlights** (\`Speisekarte\`, \`Halal\`, signature dishes).
+
+### 2. 48 High-Converting Posts & Reels Delivered
+We produced a cohesive monthly content engine mixing:
+- **Cinematic Food Reels (82.7% of total views):** Sizzling Basmati Biryani close-ups, chef kitchen prep, and Salzburg street-style hooks.
+- **High-Converting Offer Posters (14.3%):** Bold dark-gold \`TAGES-MENÜ € 5,99\` takeaway promos and signature dish spotlights (*Sabzi Gosht*, *Lamb Biryani*).
+
+![Papa Bistro 48 Posts and Reels Content Grid](/papa-bistro-smm-grid.png)
+
+---
+
+## Ready to Scale Your Brand to 20K+ Monthly Views?
+Whether you run a restaurant in Europe, a fashion brand in the UK, or a business in **Karachi (Malir, DHA, Clifton)**, **Luma Softs** manages your complete content creation, Reels editing, graphic design, and paid/organic growth.
+
+- **Explore the Case Study:** [Papa Bistro Social Media Portfolio](/portfolio/papa-bistro-social-media-management)
+- **Digital Marketing & SMM Services:** [View Full Services](/services/digital-marketing)
+- **Check Campaign Pricing:** [Open Interactive Cost Estimator](/estimator)
+- **Book Your Free Growth Strategy:** [Contact Luma Softs Today](/contact)
+`
+  },
+  {
     slug: "ai-seo-geo-rank-on-chatgpt-perplexity-google-2026",
     title: "AI SEO (GEO) in 2026: How to Rank Your Business on ChatGPT, Perplexity & Google AI Overviews",
     category: "AI SEO & GEO",

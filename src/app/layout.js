@@ -35,6 +35,8 @@ export const metadata = {
     "Fastest Website Development Malir Karachi",
     "Custom Software Company Pakistan",
     "Mobile App Development Karachi",
+    "Social Media Management Agency Karachi",
+    "Instagram Reels Growth Marketing",
     "Luma Softs",
   ],
   openGraph: {
@@ -114,6 +116,7 @@ export default function RootLayout({ children }) {
                   "Shopify Store Engineering",
                   "Technical SEO & High-Authority Backlinks",
                   "Generative Engine Optimization (GEO / AI SEO)",
+                  "Social Media Management & Instagram Reels Growth",
                   "Mobile App Development (React Native & Flutter)",
                   "AI Chatbots & Workflow Automation",
                   "UI/UX Design & Brand Identity"
