@@ -1,6 +1,64 @@
 // Centralized static blog data for Luma Softs
 export const STATIC_BLOGS = [
   {
+    slug: "ecommerce-instagram-reels-97k-views-dastiyabstore-case-study",
+    title: "How an E-Commerce Store Hit 97.1K Views & 59.8K Viewers with Instagram Reels (DastiyabStore Case Study)",
+    category: "Digital Marketing",
+    date: "December 2, 2026",
+    description: "Real Meta Business Suite & Instagram Insights breakdown for @dastiyabstore in Karachi, Pakistan: 97.1K total views, 64,582 IG views, 94.5% non-follower reach, 88.0% Reels growth, and 679 storefront link clicks.",
+    desc: "Real Meta Business Suite & Instagram Insights breakdown for @dastiyabstore in Karachi, Pakistan: 97.1K total views, 64,582 IG views, 94.5% non-follower reach, 88.0% Reels growth, and 679 storefront link clicks.",
+    content: `
+> **TL;DR:** Using short-form product Reels, structured story highlights, and conversion-focused e-commerce storytelling, **[Luma Softs](/)** scaled **DastiyabStore (@dastiyabstore)** to **97.1K Total Views (+100%)**, **59.8K Unique Viewers**, **94.5% Non-Follower Organic Reach**, and **679 direct website clicks** to [dastiyabstore.com](/portfolio/dastiyabstore).
+
+![DastiyabStore 97.1K Views Case Study](/dastiyab-smm-showcase.png)
+
+For Pakistani e-commerce stores selling **wireless earbuds, headphones, portable fans, and customized gift boxes**, relying purely on boosted posts burns cash fast. 
+
+**[Luma Softs](/)** paired our custom-built [DastiyabStore Node.js E-Commerce platform](/portfolio/dastiyabstore) with an aggressive **Instagram Reels & Meta Business Suite growth strategy**—producing **91+ posts and viral product Reels** that turned \`@dastiyabstore\` into a high-converting discovery funnel.
+
+---
+
+## Verified Meta Business Suite & Instagram Results
+
+| Performance Metric | Verified Output | Significance |
+| :--- | :--- | :--- |
+| **Combined Meta + IG Views** | **97.1K (+100%)** | Nearly 100,000 targeted impressions |
+| **Unique Viewers Reached** | **59.8K** | Fresh e-commerce shoppers nationwide |
+| **Instagram Account Views** | **64,582** | 61,989 Instagram + 2,593 Facebook |
+| **Non-Followers Discovery** | **94.5%** | Driven organically via Reels Explore & Audio |
+| **Reels Share of Views** | **88.0%** | Video outperformed static posts 19:1 |
+| **Top Single Product Reel** | **12.6K Views** | Viral unboxing & gift set showcase |
+| **Direct Storefront Link Clicks** | **679 Clicks** | High-intent Cash-on-Delivery (COD) traffic |
+
+![Meta Business Suite 97.1K Views Results](/dastiyab-smm-meta-results.png)
+
+---
+
+## Inside the 97.1K-View Strategy
+
+### 1. Product-Category Story Highlights & Bio Funnel
+Shoppers visiting \`@dastiyabstore\` see instant buying clarity:
+- Direct price anchoring (*"Rs. 599 se shuru | COD | Delivery Karachi & Nationwide"*).
+- Dedicated catalog highlights (**Reviews**, **NeckBands**, **Sales**, **TWS / Earbuds**, **FANS**, **Gift Box**, **Headphones**).
+- Direct bio checkout link to \`dastiyabstore.com\`.
+
+### 2. Unboxing & Aesthetic Reels (88.0% of Total Views)
+Instead of boring white-background catalog images, we filmed and designed high-engagement trending Reels (like the *Hello Kitty & Capybara Gift Sets* generating **409+ Likes, 30+ Comments, and 12.6K Views** on individual Reels).
+
+![DastiyabStore Instagram Insights 64582 Views](/dastiyab-smm-ig-insights.png)
+
+---
+
+## Scale Your Store to 100K+ Views with Luma Softs
+Whether you need a high-speed Shopify/WordPress/Next.js online store or complete **Reels & Social Media Management** that brings real orders:
+
+- **Explore the Case Study:** [DastiyabStore 97.1K Views Portfolio](/portfolio/dastiyabstore-social-media-growth)
+- **Digital Marketing & SMM:** [View Growth & SEO Services](/services/digital-marketing)
+- **Check SMM & Website Pricing:** [Open Interactive Cost Estimator](/estimator)
+- **Start Your Campaign:** [Contact Luma Softs Today](/contact)
+`
+  },
+  {
     slug: "social-media-management-instagram-reels-growth-20k-views-case-study",
     title: "How We Generated 20K+ Monthly Instagram Views in 30 Days for a Restaurant Brand (Papa Bistro Case Study)",
     category: "Digital Marketing",

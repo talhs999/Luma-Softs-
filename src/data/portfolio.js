@@ -16,6 +16,35 @@ export const PORTFOLIO_CATEGORIES = [
 
 export const ALL_PORTFOLIO = [
   {
+    slug: "dastiyabstore-social-media-growth",
+    title: "DastiyabStore — 97.1K+ Views E-Commerce Social Media & Reels Growth",
+    category: "Digital Marketing",
+    featuredImage: "/dastiyab-smm-showcase.png",
+    images: [
+      "/dastiyab-smm-showcase.png",
+      "/dastiyab-smm-meta-results.png",
+      "/dastiyab-smm-ig-insights.png"
+    ],
+    client: "Dastiyab Store (@dastiyabstore • Karachi, Pakistan)",
+    duration: "Ongoing Campaign",
+    technologies: [
+      "Instagram Reels",
+      "Meta Business Suite",
+      "Viral Product Hooks",
+      "E-Commerce Funnel",
+      "Content Production",
+      "Conversion Optimization"
+    ],
+    description: "Explosive social media & Reels growth campaign for Pakistani e-commerce retail brand DastiyabStore (@dastiyabstore). Produced 91+ product Reels, unboxing showcases, and viral gift-box creatives—achieving 97.1K+ total Meta & Instagram views (+100% surge), 59.8K unique viewers, 94.5% non-follower discovery, and 679 direct storefront link clicks.",
+    challenge: "DastiyabStore needed consistent organic visibility for high-demand earbuds, portable fans, headphones, and customized gift hampers in Pakistan's competitive e-commerce space without burning high ad budgets.",
+    solution: "Luma Softs engineered a Reels-first social commerce engine: produced 91+ trending short-form product Reels & graphic carousels, structured story highlights (Reviews, NeckBands, TWS/Earbuds, FANS, Gift Box), and tied every creative directly to COD & dastiyabstore.com.",
+    results: "97.1K+ total combined views (+100% growth), 64,582 Instagram account views (94.5% non-followers, 88.0% Reels share), 59.8K unique viewers reached, top product Reel hitting 12.6K organic views with 409+ likes, and 679 direct link clicks to dastiyabstore.com.",
+    testimonial: "Luma Softs took our social media to nearly 100K views! Our product Reels hit 12.6K+ views organically and drove hundreds of link clicks and Cash-on-Delivery orders straight to DastiyabStore.",
+    liveUrl: "https://www.instagram.com/dastiyabstore/",
+    icon: <TrendingUp />,
+    show_on_home: true,
+  },
+  {
     slug: "papa-bistro-social-media-management",
     title: "Papa Bistro Salzburg — Full 1-Month Social Media & Reels Growth (20K+ Views)",
     category: "Digital Marketing",
