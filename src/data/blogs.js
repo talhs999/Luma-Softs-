@@ -96,7 +96,7 @@ Built specifically for local payment workflows:
 ![Naveed Traders Daily Payment Book Cash Easypaisa JazzCash](/naveed-traders-accounts.jpg)
 
 ### 3. Real-Time Profit & Loss Reports + Excel (\`.xlsx\`) & PDF Export
-- Calculates **Net Sale − Buying Cost = Net Profit** automatically for every invoice and SKU.
+- Calculates **Net Sale - Buying Cost = Net Profit** automatically for every invoice and SKU.
 - Highlights loss-making items instantly and exports accountant-ready **Excel (\`.xlsx\`)** and **Print/PDF** reports in one click.
 
 ![Naveed Traders Profit and Loss Reports](/naveed-traders-reports.jpg)
