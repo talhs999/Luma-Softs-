@@ -1,6 +1,121 @@
 // Centralized static blog data for Luma Softs
 export const STATIC_BLOGS = [
   {
+    slug: "website-development-company-karachi-pakistan-complete-guide-2026",
+    title: "Website Development Company in Karachi, Pakistan (2026): Custom Websites, eCommerce & Pricing Guide",
+    category: "Website Development",
+    date: "December 16, 2026",
+    description: "Looking for the best website development company in Karachi or Pakistan? Compare Next.js custom website development, WordPress (starting Rs. 15,000), Shopify stores, timelines, and SEO performance with Luma Softs.",
+    desc: "Looking for the best website development company in Karachi or Pakistan? Compare Next.js custom website development, WordPress (starting Rs. 15,000), Shopify stores, timelines, and SEO performance with Luma Softs.",
+    content: `
+> **TL;DR (Quick Overview):** Professional **website development in Karachi & Pakistan** starts from **Rs. 15,000** for a clean 5–6 page WordPress business website, **Rs. 25,000–50,000** for Shopify/WooCommerce eCommerce stores (delivered in as fast as **4 days**), and **Rs. 40,000–50,000+** for custom coded **Next.js websites and stock management ERP systems**. Calculate your exact project cost immediately using our **[Free Website Cost Estimator](/estimator)**.
+
+![Custom Website Development Company in Karachi](/portfolio-landing-white.png)
+
+Whether you operate a retail brand in **Malir, DHA, Clifton, or Gulshan-e-Iqbal**, a wholesale distribution business in Karachi, or a restaurant in Europe, choosing the right **website development agency** decides whether your site brings daily sales or sits invisible on Page 10 of Google.
+
+At **[Luma Softs](/services/web-development)**, we combine ultra-fast engineering with built-in Google & AI SEO (GEO) so your website ranks faster and converts more visitors into WhatsApp & checkout leads.
+
+---
+
+## Website Development Packages & Comparison (2026)
+
+| Website Development Type | Ideal For | Delivery Time | Investment Range | Live Proof |
+| :--- | :--- | :--- | :--- | :--- |
+| **WordPress Business Website (5–6 Pages)** | Clinics, agencies, contractors, local services | 4–7 Days | **Rs. 15,000 – Rs. 30,000** | [MAK Innovation](/portfolio/mak-innovation), [Roofers](/portfolio/roofers-construction) |
+| **Shopify / WooCommerce eCommerce Store** | Fashion, perfumes, footwear, food ordering | **4–10 Days** | **Rs. 25,000 – Rs. 50,000** | [Papa Bistro](/portfolio/papa-bistro-salzburg), [Raanai Beauty](/portfolio/raanai-beauty), [Locarso UK](/portfolio/locarso-uk) |
+| **Custom Coded Website (Next.js / React)** | High-speed B2B, SaaS, global agencies | 7–14 Days | **Rs. 40,000 – Rs. 75,000** | [United Strategic Solutions](/portfolio/united-strategic-solutions) |
+| **Stock Management & Wholesale ERP** | Distributors, wholesalers, retail chains | 2–4 Weeks | **Rs. 50,000 – Rs. 120,000** | [Naveed Traders ERP](/portfolio/naveed-traders-stock-management-erp) |
+
+---
+
+## What Makes Luma Softs Rank #1 for Website Development?
+
+### 1. Sub-Second Core Web Vitals (Next.js & Optimized WordPress)
+Slow sites kill conversions—especially on Pakistani 4G mobile connections. Every website development build at Luma Softs targets **95–100 Lighthouse performance**, WebP image compression, and clean semantic HTML without bloated page-builder lag.
+
+### 2. Built-In Technical SEO & AI Search Optimization (GEO)
+Unlike ordinary agencies that hand over a broken template with missing canonicals or \`"Loading..."\` JS spinners, we bake in:
+- Self-referencing canonical URLs and automated \`sitemap.xml\`
+- JSON-LD Schema (\`LocalBusiness\`, \`Service\`, \`Product\`, \`FAQPage\`)
+- AI crawler visibility (\`/llms.txt\`) so **ChatGPT, Perplexity & Google AI Overviews** cite your business
+
+### 3. Direct Conversion Channels for Pakistani & Global Buyers
+We connect your website directly to **1-click WhatsApp ordering**, **Cash on Delivery (COD)**, **Easypaisa / JazzCash / Stripe / PayPal**, and live **Google Verified Reviews**.
+
+---
+
+## Frequently Asked Questions About Website Development
+
+### Which platform is best for website development in Pakistan: WordPress, Shopify, or Next.js?
+- Choose **WordPress** if you want an affordable 5–6 page corporate website starting from **Rs. 15,000** with easy editing.
+- Choose **Shopify or WooCommerce** if you want an online store (**Rs. 25,000–50,000**) with fast COD & card checkout.
+- Choose **Custom Next.js Website Development** (**Rs. 40,000+**) when you want 0.6s page loads, #1 SEO velocity, and zero monthly plugin headaches.
+
+### Can Luma Softs deliver an urgent website in under a week?
+Yes! Our express workflow shipped the full multilingual [Papa Bistro Salzburg](/portfolio/papa-bistro-salzburg) ordering website in **only 4 working days**.
+
+---
+
+## Launch Your Website with Luma Softs Today
+- **Explore Full Capabilities:** [Website Development Services](/services/web-development)
+- **Check Custom Software & ERPs:** [Stock & ERP Development](/services/software-development)
+- **Get Instant Pricing:** [Open Interactive Cost Estimator](/estimator)
+- **Talk to Our Karachi & Global Team:** [Start Your Project on WhatsApp / Contact](/contact)
+`
+  },
+  {
+    slug: "stock-management-wholesale-erp-software-pakistan-naveed-traders",
+    title: "Custom Stock Management & Wholesale Billing Software in Pakistan (Naveed Traders ERP Case Study)",
+    category: "Software Development",
+    date: "December 16, 2026",
+    description: "Explore how Luma Softs built a custom Stock Management, Customer Baqaya Ledger, and Profit & Loss ERP system for Naveed Traders—tracking Cash, Easypaisa, JazzCash, and Excel (.xlsx) reports.",
+    desc: "Explore how Luma Softs built a custom Stock Management, Customer Baqaya Ledger, and Profit & Loss ERP system for Naveed Traders—tracking Cash, Easypaisa, JazzCash, and Excel (.xlsx) reports.",
+    content: `
+> **TL;DR:** Many Pakistani wholesale distributors struggle with lost stock, uncollected *customer baqaya* (credit balances), and manual Excel errors. **[Luma Softs](/services/software-development)** engineered the **Naveed Traders Cosmetic Wholesale Suite**—a custom cloud Stock Management & Billing ERP featuring live SKU tracking, **Cash / Easypaisa / JazzCash / Bank** payment books, automated PKR net profit reporting, and 1-click **.xlsx / PDF** exports.
+
+![Naveed Traders Stock Management ERP Dashboard](/naveed-traders-showcase.png)
+
+If you run a wholesale, cosmetics, pharmacy, or distribution business in **Karachi or anywhere in Pakistan**, generic foreign software doesn't fit local workflows—and charges expensive monthly USD per-user fees.
+
+When **Naveed Traders** needed a dedicated **Wholesale Control Center** tailored to real Pakistani trading operations, **[Luma Softs](/)** engineered a custom web-based Stock & Accounts ERP from the ground up.
+
+---
+
+## Core Modules Built Inside the Wholesale ERP
+
+### 1. Wholesale Control Center & Live Stock Alerts
+- Instant **\`Ctrl + K\` quick search** across products, invoices, and customer accounts.
+- Real-time tracking of active cosmetic SKUs, low-stock threshold alerts, and 30-day revenue vs. net profit charts.
+
+### 2. Multi-Channel Accounts & Daily Payment Book
+Built specifically for local payment workflows:
+- Tracks every incoming collection cleanly across **Cash Counter**, **Easypaisa**, **JazzCash**, and **Bank Transfer** in one unified ledger.
+- Automated **Customer Baqaya** (receivables) tracking so zero credit balances slip through the cracks.
+
+![Naveed Traders Daily Payment Book Cash Easypaisa JazzCash](/naveed-traders-accounts.jpg)
+
+### 3. Real-Time Profit & Loss Reports + Excel (\`.xlsx\`) & PDF Export
+- Calculates **Net Sale − Buying Cost = Net Profit** automatically for every invoice and SKU.
+- Highlights loss-making items instantly and exports accountant-ready **Excel (\`.xlsx\`)** and **Print/PDF** reports in one click.
+
+![Naveed Traders Profit and Loss Reports](/naveed-traders-reports.jpg)
+
+### 4. Staff Permissions, Auto-Logout & Audit Security
+- Role-based access control (**Staff & Permissions**) + **55-minute inactivity auto-logout** and full audit trail so owner financial margins stay protected.
+
+---
+
+## Need Custom Stock Management or POS Software for Your Business?
+Own your software outright with zero monthly dollar subscriptions—built specifically around your shop, warehouse, or distribution business.
+
+- **Inspect the Full Case Study:** [Naveed Traders Stock ERP Portfolio](/portfolio/naveed-traders-stock-management-erp)
+- **Explore Custom Engineering:** [Software & ERP Development Services](/services/software-development)
+- **Estimate Your Software Budget:** [Project Cost Estimator](/estimator)
+- **Book a Free Live Demo:** [Contact Luma Softs Today](/contact)
+`
+  },
+  {
     slug: "ecommerce-instagram-reels-97k-views-dastiyabstore-case-study",
     title: "How an E-Commerce Store Hit 97.1K Views & 59.8K Viewers with Instagram Reels (DastiyabStore Case Study)",
     category: "Digital Marketing",

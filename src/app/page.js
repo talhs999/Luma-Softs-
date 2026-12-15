@@ -2,14 +2,25 @@ import React from "react";
 import HomeClient from "./HomeClient";
 
 export const metadata = {
-  title: "Top Web Development, AI & SEO Agency in Karachi | Luma Softs",
-  description: "We Are Luma Softs — engineering blazing-fast Next.js websites, 4-day WordPress & Shopify eCommerce stores, mobile apps, AI automation, and AI SEO (GEO & Backlinks) for Karachi & global brands.",
+  title: "Website Development Company in Karachi & Pakistan | Custom Websites & Software — Luma Softs",
+  description: "Top-rated website development company in Karachi, Pakistan. Luma Softs engineers fast Next.js website development, WordPress & Shopify eCommerce stores, custom stock management ERP software, and #1 Google & AI SEO (GEO).",
+  keywords: [
+    "website development",
+    "website development company",
+    "website development in Karachi",
+    "website development services Pakistan",
+    "custom website development",
+    "ecommerce website development Karachi",
+    "affordable website development Pakistan",
+    "stock management software Pakistan",
+    "Luma Softs",
+  ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "We Are Luma Softs — Web, Mobile, AI & Global SEO Agency",
-    description: "150+ websites, eCommerce stores, AI chatbots & SEO systems delivered across Pakistan, UK, Europe, UAE & US.",
+    title: "Website Development Company in Karachi & Pakistan | Luma Softs",
+    description: "Custom website development, 4-day WordPress & Shopify stores, stock management ERP systems, mobile apps & AI SEO.",
     url: "https://lumasofts.com",
     type: "website",
   },

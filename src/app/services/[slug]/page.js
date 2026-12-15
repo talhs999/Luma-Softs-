@@ -67,7 +67,13 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const title = `${service.title} Services in Karachi & Global | Luma Softs`;
+  const isWebDev = service.slug === "web-development";
+  const isSoftwareDev = service.slug === "software-development";
+  const title = isWebDev
+    ? "Website Development Company in Karachi & Pakistan | Custom Websites — Luma Softs"
+    : isSoftwareDev
+      ? "Custom Software & Stock Management ERP Development in Pakistan | Luma Softs"
+      : `${service.title} Services in Karachi & Global | Luma Softs`;
   const description = service.short_desc || service.long_desc || "Professional digital engineering services by Luma Softs.";
 
   return {

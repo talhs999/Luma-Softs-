@@ -1,6 +1,6 @@
 // Centralized portfolio data — will be fetched from Supabase later
 import React from "react";
-import { Monitor, ShoppingCart, Bot, Smartphone, Palette, BarChart, Utensils, TrendingUp } from "lucide-react";
+import { Monitor, ShoppingCart, Bot, Smartphone, Palette, BarChart, Utensils, TrendingUp, Boxes } from "lucide-react";
 
 export const PORTFOLIO_CATEGORIES = [
   "All",
@@ -15,6 +15,36 @@ export const PORTFOLIO_CATEGORIES = [
 ];
 
 export const ALL_PORTFOLIO = [
+  {
+    slug: "naveed-traders-stock-management-erp",
+    title: "Naveed Traders — Cosmetic Wholesale & Stock Management ERP Suite",
+    category: "Software Development",
+    featuredImage: "/naveed-traders-showcase.png",
+    images: [
+      "/naveed-traders-showcase.png",
+      "/naveed-traders-dashboard.jpg",
+      "/naveed-traders-accounts.jpg",
+      "/naveed-traders-reports.jpg"
+    ],
+    client: "Naveed Traders (Cosmetic Wholesale Suite)",
+    duration: "3 Weeks",
+    technologies: [
+      "Next.js",
+      "PostgreSQL",
+      "Stock & SKU Engine",
+      "Excel (.xlsx) & PDF",
+      "RBAC & Audit Logs",
+      "Cash / Easypaisa / JazzCash"
+    ],
+    description: "Custom cloud-synced Stock Management, Wholesale Billing, and Profit & Loss ERP engineered by Luma Softs for Naveed Traders. Features live cosmetic SKU inventory alerts, multi-channel Accounts & Daily Payment Book (Cash Counter, Easypaisa, JazzCash, Bank Transfer), automated Customer Baqaya tracking, quick Ctrl+K search, staff permissions, and 1-click Excel (.xlsx) & PDF financial exports.",
+    challenge: "Wholesale distributors in Pakistan often lose revenue and stock visibility across manual registers, WhatsApp orders, and fragmented Easypaisa/JazzCash/Cash collections—making real-time buying cost vs. net profit calculation and customer baqaya recovery error-prone.",
+    solution: "Luma Softs architected a fast, role-secured Wholesale Control Center with live-synced inventory & low-stock alerts, automated invoicing, 4-channel Daily Payment Book reconciliation, product-wise net margin and loss detection, and auto-logout staff audit security.",
+    results: "100% real-time visibility across SKUs, cashflow, and customer baqaya ledgers. Eliminated manual Excel errors, sped up wholesale invoice generation via Ctrl+K lookup, and automated instant .xlsx & PDF Profit & Loss reporting.",
+    testimonial: "Luma Softs built a complete stock management and wholesale accounts system tailored to how Pakistani distributors actually operate—tracking Cash, Easypaisa, JazzCash, customer baqaya, and real net profit effortlessly.",
+    liveUrl: "https://lumasofts.com/contact",
+    icon: <Boxes />,
+    show_on_home: true,
+  },
   {
     slug: "dastiyabstore-social-media-growth",
     title: "DastiyabStore — 97.1K+ Views E-Commerce Social Media & Reels Growth",

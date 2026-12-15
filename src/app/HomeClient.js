@@ -45,10 +45,18 @@ const AVATARS = [
 ];
 
 const SERVICES_PILLS = [
-  "WEB DEVELOPMENT", "SOFTWARE DEVELOPMENT", "BRANDING",
-  "UI/UX DESIGN", "MOBILE APPS", "ECOMMERCE",
-  "DIGITAL MARKETING", "CUSTOM SOFTWARE", "VIDEO EDITING",
-  "CLOUD ARCHITECTURE", "DATABASE SYSTEMS", "SEO OPTIMIZATION",
+  { label: "WEBSITE DEVELOPMENT", href: "/services/web-development" },
+  { label: "STOCK & ERP SOFTWARE", href: "/services/software-development" },
+  { label: "CUSTOM WEBSITES", href: "/services/web-development" },
+  { label: "UI/UX DESIGN", href: "/services/ui-ux-design" },
+  { label: "MOBILE APPS", href: "/services/mobile-app-development" },
+  { label: "ECOMMERCE WEBSITES", href: "/services/ecommerce-development" },
+  { label: "WORDPRESS DEVELOPMENT", href: "/services/wordpress-development" },
+  { label: "DIGITAL MARKETING & SMM", href: "/services/digital-marketing" },
+  { label: "AI CHATBOTS & AUTOMATION", href: "/services/ai-automation" },
+  { label: "CLOUD ARCHITECTURE", href: "/services/cloud-devops" },
+  { label: "SEO & BACKLINKS", href: "/services/digital-marketing" },
+  { label: "COST ESTIMATOR", href: "/estimator" },
 ];
 
 const STATS = [
@@ -133,14 +141,14 @@ const DEFAULT_REVIEWS = [
 ];
 
 const HERO_ROTATING_WORDS = [
-  "Web Development Agency",
-  "UI/UX Design Studio",
+  "Website Development Agency",
+  "Custom Website Development Studio",
+  "Stock & Wholesale ERP Team",
+  "eCommerce Website Development Team",
+  "WordPress & Shopify Agency",
   "Mobile App Development Team",
-  "Custom Software Agency",
-  "eCommerce Solutions Studio",
-  "WordPress Development Team",
-  "Digital Marketing Agency",
-  "Graphic & Branding Studio",
+  "SEO & AI Growth Agency",
+  "UI/UX Design Studio",
   "Cloud & AI Systems Team",
   "Worldwide Tech Partner"
 ];
@@ -400,7 +408,7 @@ export default function Home() {
           <div style={{ maxWidth: 780 }}>
             <motion.div variants={fadeUp} style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.45rem 1.125rem", border: "1px solid rgba(194,255,5,0.3)", borderRadius: "100px", background: "rgba(194,255,5,0.06)", backdropFilter: "blur(10px)", fontSize: "0.8125rem", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.75rem", color: "var(--primary)" }}>
               <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--primary)", display: "inline-block", boxShadow: "0 0 10px var(--primary)" }} />
-              Top-Rated Software &amp; Web Agency in Karachi
+              Top Website Development &amp; Software Company in Karachi
             </motion.div>
             <motion.h1 
               variants={fadeUp} 
@@ -446,8 +454,8 @@ export default function Home() {
               </span>
             </motion.div>
             <motion.p variants={fadeUp} style={{ fontSize: "1.125rem", color: "var(--gray)", lineHeight: 1.75, maxWidth: 660, marginBottom: "2.75rem", fontWeight: 400 }}>
-              Top-Rated Web Development &amp; Software Company in Karachi, Pakistan.
-              <span className="mobile-hidden-text"> We are a worldwide digital agency crafting high-performance websites, custom applications, and scalable digital solutions for modern businesses.</span>
+              Top-Rated Website Development Company in Karachi, Pakistan.
+              <span className="mobile-hidden-text"> We engineer blazing-fast custom website development, Shopify &amp; WordPress eCommerce stores, stock management ERP systems, and scalable software for growing businesses worldwide.</span>
               <style>{`
                 @media (max-width: 768px) {
                   .mobile-hidden-text { display: ${isExpanded ? "inline" : "none"}; }
@@ -561,14 +569,14 @@ export default function Home() {
             <span style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase" }}>WHAT WE OFFER</span>
           </motion.div>
 
-          <motion.h2 variants={fadeUp} style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 400, lineHeight: 1.1, letterSpacing: "-0.02em", marginBottom: "4rem", maxWidth: 900 }}>
-            WE OFFER COMPREHENSIVE SERVICES THAT HELP BUSINESSES ESTABLISH A <span style={{ color: "var(--gray)" }}>STRONG ONLINE PRESENCE.</span>
+          <motion.h2 variants={fadeUp} style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 400, lineHeight: 1.1, letterSpacing: "-0.02em", marginBottom: "4rem", maxWidth: 960 }}>
+            CUSTOM WEBSITE DEVELOPMENT, STOCK ERP &amp; ECOMMERCE SOLUTIONS THAT BUILD A <span style={{ color: "var(--gray)" }}>DOMINANT ONLINE PRESENCE.</span>
           </motion.h2>
 
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "1.25rem", maxWidth: 1000, margin: "0 auto" }}>
             {SERVICES_PILLS.map((service, i) => (
               <motion.div key={i} variants={waveItem}>
-                <Link href="/services" style={{
+                <Link href={service.href} style={{
                   display: "block",
                   padding: "1rem 2rem",
                   borderRadius: 9999,
@@ -590,7 +598,7 @@ export default function Home() {
                     e.currentTarget.style.color = "var(--primary)";
                     e.currentTarget.style.transform = "scale(1)";
                   }}>
-                  {service}
+                  {service.label}
                 </Link>
               </motion.div>
             ))}
