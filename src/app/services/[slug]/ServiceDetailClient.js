@@ -44,13 +44,15 @@ export default function ServiceDetailClient({ service }) {
             {(() => { const Icon = ICON_MAP[service.icon] || Globe; return <Icon size={26} color="var(--primary)" />; })()}
           </div>
           <h1 style={{ fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 700, letterSpacing: "-0.02em" }}>
-            {service.title}
+            {service.h1 || service.title}
           </h1>
         </div>
 
-        <p style={{ color: "var(--gray)", fontSize: "1.125rem", lineHeight: 1.7, marginBottom: "2rem", maxWidth: 700 }}>
-          {service.long_desc}
-        </p>
+        {String(service.long_desc || "").split(/\n\s*\n/).map((para, i) => (
+          <p key={i} style={{ color: "var(--gray)", fontSize: "1.125rem", lineHeight: 1.7, marginBottom: "1.25rem", maxWidth: 700 }}>
+            {para}
+          </p>
+        ))}
 
         {service.image && (
           <div style={{ marginBottom: "3rem", borderRadius: 16, overflow: "hidden", border: "1px solid var(--border)", width: "100%" }}>
@@ -96,6 +98,67 @@ export default function ServiceDetailClient({ service }) {
             </div>
           </div>
         )}
+
+        {/* Extra sections (comparison, pricing, process, proof) */}
+        {service.extraSections && service.extraSections.length > 0 && service.extraSections.map((section, si) => (
+          <div key={si} style={{ marginBottom: "3rem" }}>
+            <h2 style={{ fontWeight: 600, fontSize: "1.25rem", marginBottom: "1.25rem" }}>
+              <span style={{ color: "var(--primary)" }}>●</span> {section.heading}
+            </h2>
+            {section.paragraphs && section.paragraphs.map((para, i) => (
+              <p key={i} style={{ color: "var(--gray)", fontSize: "0.9375rem", lineHeight: 1.7, marginBottom: "1rem", maxWidth: 700 }}>
+                {para}
+              </p>
+            ))}
+            {section.list && (
+              <ul style={{ display: "flex", flexDirection: "column", gap: "0.5rem", color: "var(--gray)", fontSize: "0.9375rem", paddingLeft: "1.25rem", marginBottom: "1rem" }}>
+                {section.list.map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+            )}
+            {section.orderedList && (
+              <ol style={{ display: "flex", flexDirection: "column", gap: "0.5rem", color: "var(--gray)", fontSize: "0.9375rem", paddingLeft: "1.25rem", marginBottom: "1rem" }}>
+                {section.orderedList.map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ol>
+            )}
+            {section.table && (
+              <div style={{ overflowX: "auto", marginBottom: "1rem" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem", color: "var(--gray)" }}>
+                  <thead>
+                    <tr>
+                      {section.table.headers.map((h, i) => (
+                        <th key={i} style={{ textAlign: "left", padding: "0.75rem", border: "1px solid var(--border)", color: "var(--fg)", fontWeight: 600 }}>{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row, i) => (
+                      <tr key={i}>
+                        {row.map((cell, j) => (
+                          <td key={j} style={{ padding: "0.75rem", border: "1px solid var(--border)", verticalAlign: "top", lineHeight: 1.6 }}>{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {section.links && (
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem 1.25rem" }}>
+                {section.links.map((l, i) => (
+                  l.href.startsWith("http") ? (
+                    <a key={i} href={l.href} target="_blank" rel="noopener noreferrer" style={{ color: "var(--primary)", fontSize: "0.9375rem" }}>{l.label} ↗</a>
+                  ) : (
+                    <Link key={i} href={l.href} style={{ color: "var(--primary)", fontSize: "0.9375rem" }}>{l.label} →</Link>
+                  )
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
 
         {/* FAQ */}
         {service.faq && service.faq.length > 0 && (

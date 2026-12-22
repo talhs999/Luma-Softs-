@@ -3,12 +3,12 @@ import { query } from "../../lib/db";
 import { ALL_PORTFOLIO } from "../../data/portfolio";
 import PortfolioClient from "./PortfolioClient";
 
-// 0 to bypass caching so we always fetch latest portfolio
-export const revalidate = 0;
+// Revalidate hourly instead of on every visit (see revalidate below)
+export const revalidate = 3600;
 
 export const metadata = {
-  title: "Our Work & Case Studies — Shopify, WordPress & Next.js Portfolio | Luma Softs",
-  description: "Explore 150+ websites, rapid 4-day eCommerce stores, UK/Europe luxury brands, and custom software case studies built by Luma Softs.",
+  title: "Our Work | Website Design for UK, Pakistan & Global Businesses | Luma Softs",
+  description: "Case studies from Luma Softs, a website design agency for UK and Pakistan small businesses: online stores, restaurant ordering websites, dealer systems and custom software, with real project details.",
   alternates: {
     canonical: "/portfolio",
   },

@@ -5,7 +5,7 @@ import { query } from "../../../lib/db";
 import { ALL_SERVICES } from "../../../data/services";
 import ServiceDetailClient from "./ServiceDetailClient";
 
-export const revalidate = 0;
+export const revalidate = 3600;
 
 const SLUG_ICON_FALLBACK = {
   "web-development": "Monitor",
@@ -44,6 +44,9 @@ async function getServiceBySlug(slug) {
     return {
       slug: fallback.slug,
       title: fallback.title,
+      h1: fallback.h1,
+      metaTitle: fallback.metaTitle,
+      metaDescription: fallback.metaDescription,
       icon: SLUG_ICON_FALLBACK[fallback.slug] || "Globe",
       image: fallback.image,
       short_desc: fallback.shortDesc,
@@ -51,6 +54,7 @@ async function getServiceBySlug(slug) {
       features: fallback.features || [],
       benefits: fallback.benefits || [],
       faq: fallback.faq || [],
+      extraSections: fallback.extraSections || [],
     };
   }
   return null;
@@ -73,8 +77,8 @@ export async function generateMetadata({ params }) {
     ? "Website Development Company in Karachi & Pakistan | Custom Websites — Luma Softs"
     : isSoftwareDev
       ? "Custom Software & Stock Management ERP Development in Pakistan | Luma Softs"
-      : `${service.title} Services in Karachi & Global | Luma Softs`;
-  const description = service.short_desc || service.long_desc || "Professional digital engineering services by Luma Softs.";
+      : service.metaTitle || `${service.title} Services in Karachi & Global | Luma Softs`;
+  const description = service.metaDescription || service.short_desc || service.long_desc || "Professional digital engineering services by Luma Softs.";
 
   return {
     title,

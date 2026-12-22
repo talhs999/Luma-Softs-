@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Frequently Asked Questions — Website Cost, SEO & Timelines | Luma Softs",
-  description: "Answers to common questions about website development costs in Karachi, 4-day rapid WordPress/Shopify delivery, custom apps, payment milestones, and AI SEO (GEO).",
+  title: "FAQs | Website Banwane Ki Price, Timelines & SEO in Pakistan | Luma Softs",
+  description: "Website banwane ki price in Pakistan, explained clearly. WordPress from Rs 15,000, online stores Rs 25,000 to 50,000, Next.js from Rs 40,000, software from Rs 50,000, plus timelines and payment steps.",
   alternates: {
     canonical: "/faq",
   },

@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Contact Luma Softs — Free Web, App & SEO Consultation in Karachi",
-  description: "Start your digital project with Luma Softs. Contact our web development, mobile app, AI automation, and SEO engineers in Karachi via WhatsApp (+92 313 666 1921) or email.",
+  title: "Contact a Website Designer in Karachi | Free Consultation | Luma Softs",
+  description: "Talk to a website designer in Karachi. Luma Softs builds websites, online stores and custom software for Pakistan and UK businesses. Free first consultation on WhatsApp +92 313 666 1921.",
   alternates: {
     canonical: "/contact",
   },

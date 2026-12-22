@@ -5,11 +5,11 @@ import { query } from "../../lib/db";
 import { ALL_SERVICES } from "../../data/services";
 import { Globe, ShoppingCart, Cpu, Smartphone, Target, PenTool, BarChart3, Bot, FileText, Settings, Brush, LineChart, Plug, Video, Cloud, Shield, Search, Monitor } from "lucide-react";
 
-export const revalidate = 0;
+export const revalidate = 3600;
 
 export const metadata = {
-  title: "Web, Mobile, AI & SEO Services in Karachi | Luma Softs",
-  description: "Explore 15+ full-stack digital services by Luma Softs: Next.js Web Development, WordPress & Shopify Stores, Mobile Apps, AI Automation, Cybersecurity, and Technical & AI SEO (GEO).",
+  title: "Website Development Services in Pakistan | Web, Store, Software & SEO | Luma Softs",
+  description: "Website development services in Pakistan by Luma Softs Karachi: custom websites, WordPress and Shopify online stores, custom software, mobile apps, AI automation and AI SEO. Clear prices, free first consultation on WhatsApp.",
   alternates: {
     canonical: "/services",
   },

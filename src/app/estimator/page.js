@@ -3,8 +3,8 @@ import Script from "next/script";
 import EstimatorClient from "./EstimatorClient";
 
 export const metadata = {
-  title: "Website, App & SEO Cost Calculator 2026 (PKR / USD / GBP) | Luma Softs",
-  description: "Free interactive website, Shopify/WordPress eCommerce, mobile app, and SEO cost calculator for Pakistan, UK, UAE & US businesses. Instant timeline & quote.",
+  title: "Website Cost Calculator & SEO Cost Calculator Pakistan | Luma Softs",
+  description: "Free website and SEO cost calculator. Check website banwane ki price in Pakistan before you talk to anyone: WordPress from Rs 15,000, online stores Rs 25,000 to 50,000, Next.js from Rs 40,000, software from Rs 50,000.",
   alternates: {
     canonical: "/estimator",
   },
