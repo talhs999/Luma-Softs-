@@ -5,8 +5,8 @@ import { query } from "../../lib/db";
 import { STATIC_BLOGS } from "../../data/blogs";
 
 export const metadata = {
-  title: "Tech, SEO & AI (GEO) Blog — Guides & Case Studies | Luma Softs",
-  description: "Actionable guides on website pricing in Karachi, high-authority backlinks, AI SEO (GEO for ChatGPT & Perplexity), and 4-day eCommerce case studies by Luma Softs.",
+  title: "Blog | Rank on Google and ChatGPT, Website Prices & Case Studies | Luma Softs",
+  description: "Practical guides from Luma Softs Karachi: how to rank on Google and ChatGPT, website prices in Pakistan, online store case studies and AI SEO checks for small businesses.",
   alternates: {
     canonical: "/blogs",
   },
@@ -17,7 +17,7 @@ export const metadata = {
   },
 };
 
-export const revalidate = 0; // Ensures it fetches fresh blogs on every load
+export const revalidate = 3600; // Revalidate hourly: fresh content within an hour, without rebuilding on every visit
 
 export default async function BlogsPage() {
   let ALL_BLOGS = [];

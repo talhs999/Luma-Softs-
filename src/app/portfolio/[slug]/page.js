@@ -5,7 +5,7 @@ import { query } from "../../../lib/db";
 import { ALL_PORTFOLIO } from "../../../data/portfolio";
 import PortfolioDetailClient from "./PortfolioDetailClient";
 
-export const revalidate = 0;
+export const revalidate = 3600;
 
 async function getPortfolioProject(rawSlug) {
   const slug = decodeURIComponent(rawSlug);

@@ -6,7 +6,7 @@ import { STATIC_BLOGS } from "../../../data/blogs";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-export const revalidate = 0;
+export const revalidate = 3600;
 
 async function getBlogPost(slug) {
   try {

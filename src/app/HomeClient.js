@@ -217,7 +217,6 @@ export default function Home() {
   const [wordIndex, setWordIndex] = useState(0);
   const [selectedTechCategory, setSelectedTechCategory] = useState("All");
 
-  const [activeHeroVideo, setActiveHeroVideo] = useState(0);
   const [homeProjects, setHomeProjects] = useState(() =>
     ALL_PORTFOLIO.filter((p) => p.show_on_home).map((item, index) => ({
       id: index + 1,
@@ -255,13 +254,6 @@ export default function Home() {
     const defaultFeatured = ALL_PORTFOLIO.filter(p => p.show_on_home);
     setHomeProjects(defaultFeatured.length > 0 ? defaultFeatured : ALL_PORTFOLIO.slice(0, 3));
   };
-
-  useEffect(() => {
-    const videoTimer = setInterval(() => {
-      setActiveHeroVideo((prev) => (prev === 0 ? 1 : 0));
-    }, 8000);
-    return () => clearInterval(videoTimer);
-  }, []);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -321,7 +313,8 @@ export default function Home() {
       {/* ═══ HERO ═══ */}
       <section style={{ position: "relative", minHeight: "100vh", display: "flex", alignItems: "center", marginTop: "-72px", paddingTop: "72px", overflow: "hidden", background: "#050505" }}>
 
-        {/* Full-width dual synced video background with seamless 2.5s crossfade, frosted blur and gradient blend */}
+        {/* Single hero video background (hero-bg-2.mp4 removed: it was 9.9 MB and
+            only used for an 8s crossfade). Poster shows instantly while it loads. */}
         <div style={{ position: "absolute", inset: 0, zIndex: 0, overflow: "hidden" }}>
           <video
             src="/hero-bg.mp4"
@@ -329,32 +322,15 @@ export default function Home() {
             loop
             muted
             playsInline
-            preload="auto"
-            style={{ 
+            preload="metadata"
+            poster="/hero-bg.png"
+            style={{
               position: "absolute",
               inset: 0,
-              width: "100%", 
-              height: "100%", 
-              objectFit: "cover", 
-              opacity: activeHeroVideo === 0 ? 0.45 : 0,
-              transition: "opacity 2.5s ease-in-out"
-            }}
-          />
-          <video
-            src="/hero-bg-2.mp4"
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
-            style={{ 
-              position: "absolute",
-              inset: 0,
-              width: "100%", 
-              height: "100%", 
-              objectFit: "cover", 
-              opacity: activeHeroVideo === 1 ? 0.45 : 0,
-              transition: "opacity 2.5s ease-in-out"
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              opacity: 0.45,
             }}
           />
           {/* Smooth dark gradient fading from left (behind text) to right */}
@@ -421,6 +397,7 @@ export default function Home() {
               }}
             >
               We Are <span style={{ color: "var(--primary)" }}>Luma Softs</span>
+              <span className="sr-only">, a web development company in Pakistan based in Karachi, building websites, online stores and AI SEO for Pakistan, UK, US and Australia</span>
             </motion.h1>
             <motion.div 
               variants={fadeUp} 
@@ -1045,7 +1022,7 @@ export default function Home() {
           loop
           muted
           playsInline
-          preload="auto"
+          preload="metadata"
           style={{
             position: "fixed",
             top: 0,

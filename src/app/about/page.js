@@ -3,8 +3,8 @@ import { Target, Handshake, Star, Globe2 } from "lucide-react";
 import TeamSection from "../../components/TeamSection";
 
 export const metadata = {
-  title: "About Luma Softs — Founders, Vision & Engineering Team in Karachi",
-  description: "Meet the team behind Luma Softs (founded by Talha Khan, Mustufa Ali & Arhum Noman). Delivering high-speed websites, AI solutions, and global SEO growth.",
+  title: "About Luma Softs | Software House in Karachi, Pakistan",
+  description: "Luma Softs is a software house in Karachi founded by Talha Khan, Mustufa Ali and Arhum Noman. We build websites, online stores and custom software for Pakistan, UK, US and Australia clients.",
   alternates: {
     canonical: "/about",
   },
