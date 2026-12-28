@@ -46,10 +46,11 @@ export default function ToolPageShell({ title, intro, children, steps, faqs, oth
   return (
     <main>
       <div className="section-container" style={{ maxWidth: 980, paddingTop: "3.5rem", paddingBottom: "4rem" }}>
-        <h1 className="section-title" style={{ textAlign: "left" }}>{title}</h1>
-        <p className="section-subtitle" style={{ margin: "1rem 0 2.5rem", textAlign: "left" }}>{intro}</p>
+        <h1 className="section-title" style={{ textAlign: "left", marginBottom: "1.5rem" }}>{title}</h1>
 
         <AdBanner toolName={toolName} variant="top" />
+
+        <p className="section-subtitle" style={{ margin: "0 0 2.5rem", textAlign: "left" }}>{intro}</p>
 
         {children}
 
