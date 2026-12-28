@@ -8,6 +8,8 @@ const QUICK_LINKS = [
   { href: "/services", label: "Services" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/estimator", label: "Project Cost Estimator" },
+  { href: "/tools/qr-code-generator", label: "Free QR Code Generator" },
+  { href: "/tools/whatsapp-link-generator", label: "WhatsApp Link Generator" },
   { href: "/blogs", label: "Blogs & SEO Guides" },
   { href: "/faq", label: "FAQ" },
 ];
