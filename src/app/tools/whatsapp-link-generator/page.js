@@ -64,6 +64,7 @@ export default function WhatsAppLinkGeneratorPage() {
         {JSON.stringify(schema)}
       </Script>
       <ToolPageShell
+        toolName="WhatsApp link generator"
         title="WhatsApp Link Generator"
         intro="Apna WhatsApp number aur pehla message likhein, aap ka wa.me link foran ban jayega. Link copy karke Instagram bio, Facebook page ya website par lagayein, aur usi link ka QR code download karke shop ke counter par bhi laga sakte hain. Bilkul free hai, sign up bhi nahi hai."
         steps={[

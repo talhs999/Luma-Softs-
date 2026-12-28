@@ -64,6 +64,7 @@ export default function QrCodeGeneratorPage() {
         {JSON.stringify(schema)}
       </Script>
       <ToolPageShell
+        toolName="QR code generator"
         title="Free QR Code Generator With Logo"
         intro="Apna website link, WhatsApp link ya koi bhi text likhein, beech me apna logo lagayein, rang apni brand ke hisaab se choose karein aur PNG download kar lein. Koi sign up nahi, koi watermark nahi. QR aap ke browser me hi banta hai, is liye foran tayyar ho jata hai."
         steps={[

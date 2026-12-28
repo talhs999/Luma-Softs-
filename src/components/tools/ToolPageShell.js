@@ -1,14 +1,59 @@
 import React from "react";
 import Link from "next/link";
 
-export default function ToolPageShell({ title, intro, children, steps, faqs, otherTool }) {
+
+function AdBanner({ toolName, variant }) {
+  const message = encodeURIComponent(
+    `Assalamualaikum, mujhe website banwani hai. Main aap ke ${toolName} tool se aaya hun.`
+  );
+  const href = `https://wa.me/923136661921?text=${message}`;
+  const top = variant === "top";
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Luma Softs ad, WhatsApp par baat karein"
+      style={{
+        display: "block",
+        textDecoration: "none",
+        color: "#f4fff6",
+        background: "linear-gradient(120deg, #07130c 0%, #0d2b18 55%, #14532d 100%)",
+        border: "2px solid var(--primary)",
+        borderRadius: 18,
+        padding: top ? "2rem 1.8rem" : "1.8rem",
+        margin: top ? "0 0 2.5rem" : "2.5rem 0 0",
+        boxShadow: "0 12px 40px rgba(0,0,0,0.35)",
+      }}
+    >
+      <span style={{ display: "inline-block", fontSize: "0.72rem", letterSpacing: "0.14em", textTransform: "uppercase", opacity: 0.75, marginBottom: "0.7rem" }}>
+        Ad · Luma Softs
+      </span>
+      <span style={{ display: "block", fontSize: top ? "clamp(1.7rem, 5vw, 2.5rem)" : "clamp(1.5rem, 4.5vw, 2.1rem)", fontWeight: 800, lineHeight: 1.2, marginBottom: "0.7rem" }}>
+        {top ? "Website jo order laaye, sirf design nahi" : "Apni website bhi banwao, pehli consultation free"}
+      </span>
+      <span style={{ display: "block", lineHeight: 1.7, opacity: 0.92, maxWidth: 640, marginBottom: "1.3rem" }}>
+        WordPress website Rs 15,000 se shuru. Complete basic 5 page site Rs 25,000 me, free hosting aur 1 saal ke free domain ke saath. Karachi se UK, US aur Australia tak businesses ke liye websites banate hain.
+      </span>
+      <span style={{ display: "inline-block", padding: "0.95rem 1.8rem", borderRadius: 12, background: "var(--primary)", color: "#06130b", fontWeight: 800 }}>
+        WhatsApp pe baat karein
+      </span>
+    </a>
+  );
+}
+
+export default function ToolPageShell({ title, intro, children, steps, faqs, otherTool, toolName = "free tool" }) {
   return (
     <main>
       <div className="section-container" style={{ maxWidth: 980, paddingTop: "3.5rem", paddingBottom: "4rem" }}>
         <h1 className="section-title" style={{ textAlign: "left" }}>{title}</h1>
         <p className="section-subtitle" style={{ margin: "1rem 0 2.5rem", textAlign: "left" }}>{intro}</p>
 
+        <AdBanner toolName={toolName} variant="top" />
+
         {children}
+
+        <AdBanner toolName={toolName} variant="bottom" />
 
         <section style={{ marginTop: "3.5rem" }}>
           <h2 style={{ fontSize: "1.6rem", marginBottom: "1.2rem" }}>Kaise kaam karta hai</h2>
@@ -37,7 +82,7 @@ export default function ToolPageShell({ title, intro, children, steps, faqs, oth
             QR aur WhatsApp link to shuruaat hai. Asal order tab aata hai jab customer ko aap ki apni website mile, jahan wo price dekhe aur seedha WhatsApp par baat kare. Karachi se UK, US aur Australia tak businesses ke liye websites banate hain.
           </p>
           <a
-            href="https://wa.me/923136661921?text=Assalamualaikum%2C%20mujhe%20website%20ke%20baare%20me%20maloomat%20chahiye."
+            href={`https://wa.me/923136661921?text=${encodeURIComponent(`Assalamualaikum, mujhe website banwani hai. Main aap ke ${toolName} tool se aaya hun.`)}`}
             target="_blank"
             rel="noopener noreferrer"
             style={{ display: "inline-block", padding: "0.95rem 1.8rem", borderRadius: 12, background: "var(--primary)", color: "#06130b", fontWeight: 700, textDecoration: "none" }}
