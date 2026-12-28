@@ -75,6 +75,8 @@ export default async function sitemap() {
     { path: "/services", priority: 0.95, freq: "weekly" },
     { path: "/portfolio", priority: 0.95, freq: "weekly" },
     { path: "/estimator", priority: 0.9, freq: "weekly" },
+    { path: "/tools/qr-code-generator", priority: 0.9, freq: "monthly" },
+    { path: "/tools/whatsapp-link-generator", priority: 0.9, freq: "monthly" },
     { path: "/blogs", priority: 0.9, freq: "daily" },
     { path: "/contact", priority: 0.9, freq: "monthly" },
     { path: "/about", priority: 0.8, freq: "monthly" },
